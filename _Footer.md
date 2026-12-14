@@ -1,0 +1,1 @@
+Generated from [docs/wiki](https://github.com/dzyla/celeris/tree/5987584de/docs/wiki) at commit `5987584` by `scripts/export_github_wiki.py`; edit the files there, not this wiki. The dashboard shows the same pages with rendered equations under Docs > How it works.
